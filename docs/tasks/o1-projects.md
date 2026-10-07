@@ -1,0 +1,6 @@
+You are an `opencode` worker (session O1). Before anything, read these files in the project root: docs/worker-brief.md (rules + contract), src/data/projects.ts, src/app/globals.css.
+
+Create exactly ONE file and nothing else: src/components/sections/Projects.tsx
+Spec: see "Ownership → opencode → Projects.tsx" in the brief. Default export `Projects`. Import `featured` from "@/data/projects". Large editorial numbered case-study rows (not a generic 3-column grid): index "01", name, tag (mono eyebrow), "Problem" label + problem, summary, features list (hairline-ruled), stack chips (.chip), "View code" link and, when liveUrl exists, a secondary "Live" link. The whole row is a real link to repoUrl (stretched-link pattern: `<a>` with `after:absolute after:inset-0`, row `relative`), live link sits above it with `relative z-10`. Hover: accent line slides in, arrow nudges. Use framer-motion whileInView fade/translate (once), respect useReducedMotion. Section id="projects" with .section and .wrap; heading "Selected work" using .h-display.
+
+Verify: `npx tsc --noEmit` (ignore errors only from files owned by other workers that do not exist yet) and `npx eslint src/components/sections/Projects.tsx`. No git, no installs. Print the file written.
