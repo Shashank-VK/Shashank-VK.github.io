@@ -24,18 +24,18 @@ import {
  * - Static chips row below guarantees density even when stepper is mid-animation.
  */
 const skillLogos = [
-  { icon: <Code size={28} className="text-accent" aria-hidden="true" />, label: "TypeScript" },
-  { icon: <Globe size={28} className="text-accent" aria-hidden="true" />, label: "Next.js" },
+  { icon: <Code size={28} className="text-accent" aria-hidden="true" />, label: "LLM Evaluation" },
+  { icon: <Globe size={28} className="text-accent" aria-hidden="true" />, label: "LangGraph" },
   { icon: <FileCode size={28} className="text-accent" aria-hidden="true" />, label: "Python" },
   { icon: <Database size={28} className="text-accent" aria-hidden="true" />, label: "PostgreSQL" },
-  { icon: <Zap size={28} className="text-accent" aria-hidden="true" />, label: "Redis" },
+  { icon: <Zap size={28} className="text-accent" aria-hidden="true" />, label: "React" },
   { icon: <Container size={28} className="text-accent" aria-hidden="true" />, label: "Docker" },
-  { icon: <KeyRound size={28} className="text-accent" aria-hidden="true" />, label: "SCIM 2.0" },
-  { icon: <ShieldCheck size={28} className="text-accent" aria-hidden="true" />, label: "HMAC / AES-GCM" },
-  { icon: <Layers size={28} className="text-accent" aria-hidden="true" />, label: "BullMQ" },
+  { icon: <KeyRound size={28} className="text-accent" aria-hidden="true" />, label: "RAG / pgvector" },
+  { icon: <ShieldCheck size={28} className="text-accent" aria-hidden="true" />, label: "MCP" },
+  { icon: <Layers size={28} className="text-accent" aria-hidden="true" />, label: "Django REST" },
   { icon: <Server size={28} className="text-accent" aria-hidden="true" />, label: "FastAPI" },
-  { icon: <DatabaseBackup size={28} className="text-accent" aria-hidden="true" />, label: "Supabase" },
-  { icon: <Palette size={28} className="text-accent" aria-hidden="true" />, label: "Tailwind" },
+  { icon: <DatabaseBackup size={28} className="text-accent" aria-hidden="true" />, label: "TypeScript" },
+  { icon: <Palette size={28} className="text-accent" aria-hidden="true" />, label: "Java" },
 ];
 
 export default function Skills() {
@@ -60,7 +60,7 @@ export default function Skills() {
             Stack
           </h2>
           <p className="mt-3 text-sm text-muted">
-            Technologies exercised across prod repos — auto-stepping showcase.
+            Only skills proven by a project or job below — no filler.
           </p>
         </div>
 
