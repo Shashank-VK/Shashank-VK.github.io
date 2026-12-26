@@ -1,4 +1,4 @@
-import { GITHUB_URL } from "@/data/projects";
+import { EMAIL, GITHUB_URL, LINKEDIN_URL, RESUME_URL } from "@/data/projects";
 import { ArrowUpRight, MapPin } from "lucide-react";
 import EmberField from "@/components/ui/ember-field";
 
@@ -35,7 +35,7 @@ export default function Contact() {
               Let&rsquo;s build something substantial.
             </h2>
             <p className="mt-6 text-base leading-relaxed text-muted sm:text-lg">
-              Open to backend, identity, and applied AI roles.
+              Available now for AI, backend and forward-deployed engineering internships and roles, on-site in Bengaluru or remote in India. Based in Bengaluru, graduating May 2027.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -49,13 +49,24 @@ export default function Contact() {
                 <span>Connect on GitHub</span>
                 <ArrowUpRight className="size-4" aria-hidden="true" />
               </a>
+              <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="btn">
+                <span>LinkedIn</span>
+                <ArrowUpRight className="size-4" aria-hidden="true" />
+              </a>
+              <a href={`mailto:${EMAIL}`} className="btn">
+                <span>{EMAIL}</span>
+              </a>
+              <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" className="btn">
+                <span>Resume (PDF)</span>
+                <ArrowUpRight className="size-4" aria-hidden="true" />
+              </a>
             </div>
           </div>
 
           <div className="relative z-10 mt-16 border-t border-line/60 pt-8 flex flex-wrap items-center justify-between gap-4">
             <div className="flex items-center gap-2 text-xs text-muted">
               <MapPin className="size-3.5 text-accent" />
-              <span className="mono">Bengaluru, India · Available Worldwide</span>
+              <span className="mono">Bengaluru, India · Available now</span>
             </div>
             <p className="mono text-xs tracking-wider text-muted uppercase">
               © {year} Shashankareddy Karamudi
