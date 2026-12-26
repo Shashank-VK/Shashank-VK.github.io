@@ -43,19 +43,14 @@ export const dynamic = "force-static";
 export const revalidate = 3600;
 
 const FALLBACK_REPOS: Repo[] = [
-  { name: "apertureID", fork: false, language: "TypeScript", pushed_at: "2026-09-28T12:00:00Z" },
-  { name: "truestate", fork: false, language: "TypeScript", pushed_at: "2026-09-20T12:00:00Z" },
-  { name: "green-grid-ai", fork: false, language: "TypeScript", pushed_at: "2026-08-14T12:00:00Z" },
-  { name: "Ai-solar-panel", fork: false, language: "Python", pushed_at: "2026-07-30T12:00:00Z" },
-  { name: "brute-force", fork: false, language: "TypeScript", pushed_at: "2026-09-12T12:00:00Z" },
-  { name: "seo-inspector-saas", fork: false, language: "TypeScript", pushed_at: "2026-08-02T12:00:00Z" },
-  { name: "3d_commercial_ad", fork: false, language: "JavaScript", pushed_at: "2026-06-18T12:00:00Z" },
-  { name: "annapurneshwari-clinic", fork: false, language: "TypeScript", pushed_at: "2026-05-27T12:00:00Z" },
-  { name: "naviqon-landing", fork: false, language: "JavaScript", pushed_at: "2026-05-10T12:00:00Z" },
-  { name: "portfolio", fork: false, language: "TypeScript", pushed_at: "2026-10-02T12:00:00Z" },
-  { name: "identity-notes", fork: false, language: "Python", pushed_at: "2026-04-22T12:00:00Z" },
-  { name: "realtime-demos", fork: false, language: "JavaScript", pushed_at: "2026-03-15T12:00:00Z" },
-  { name: "ml-scratchpad", fork: false, language: "Python", pushed_at: "2026-02-08T12:00:00Z" },
+  { name: "casegate", fork: false, language: "Python", pushed_at: "2026-12-21T12:00:00Z" },
+  { name: "karbon", fork: false, language: "Python", pushed_at: "2026-12-17T12:00:00Z" },
+  { name: "talent-market-scout", fork: false, language: "Python", pushed_at: "2026-12-14T12:00:00Z" },
+  { name: "evalforge", fork: false, language: "Python", pushed_at: "2026-10-21T12:00:00Z" },
+  { name: "voicepilot", fork: false, language: "Python", pushed_at: "2026-10-26T12:00:00Z" },
+  { name: "green-grid-ai", fork: false, language: "TypeScript", pushed_at: "2026-11-25T12:00:00Z" },
+  { name: "projectflow", fork: false, language: "Python", pushed_at: "2026-10-21T12:00:00Z" },
+  { name: "groundedqa", fork: false, language: "Python", pushed_at: "2026-10-26T12:00:00Z" },
 ];
 
 export default async function GitHubActivity() {
@@ -84,7 +79,7 @@ export default async function GitHubActivity() {
         Live Engineering Pulse
       </h2>
       <p className="mt-3 max-w-2xl text-base text-muted">
-        Realtime metadata fetched directly from GitHub API.
+        Repository metadata fetched from the GitHub API at build time.
       </p>
     </div>
   );
@@ -224,7 +219,7 @@ export default async function GitHubActivity() {
 
           <div className="mt-8 pt-6 border-t border-line/60 flex flex-wrap items-center justify-between gap-4">
             <p className="text-sm text-muted">
-              Source code, commit logs, and implementation PRs publicly auditable on GitHub.
+              Source code and commit history are public on GitHub.
             </p>
             {profileButton}
           </div>
