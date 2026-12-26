@@ -2,13 +2,13 @@ import { ArrowUpRight, MapPin } from "lucide-react";
 import EmberField from "@/components/ui/ember-field";
 
 const stats = [
-  { value: "04", label: "Projects" },
-  { value: "03", label: "Core Stacks" },
-  { value: "2027", label: "Graduation" },
+  { value: "06", label: "Featured projects" },
+  { value: "8.9/10", label: "CGPA" },
+  { value: "May 2027", label: "B.Tech CSE graduation" },
   { value: "Bengaluru", label: "Based In" },
 ] as const;
 
-const chips = ["SCIM 2.0", "Identity", "Infrastructure", "Applied ML"] as const;
+const chips = ["AI Agents", "LangGraph", "LLM Evaluation", "Backend"] as const;
 
 /**
  * About — two frosted cards.
@@ -34,8 +34,14 @@ export default function About() {
           <div className="min-w-0">
             <p className="eyebrow">About</p>
             <p className="mt-3 max-w-2xl text-[0.95rem] leading-relaxed text-fg">
-              Software engineer in Bengaluru building ApertureID (SCIM 2.0
-              gateway), drift-reconciliation systems, and applied ML products.
+              Final-year B.Tech CSE student at CMR University, Bengaluru
+              (graduating May 2027, CGPA 8.9/10), available now for AI,
+              backend and forward-deployed engineering roles. Experience:
+              Development Intern at JB Arrow Star, Jun-Jul 2025 (Java, SCIM 2.0,
+              OAuth 2.0, REST) and Interface Specialist at Infyntrek Systems,
+              Sep-Dec 2025 remote (Figma
+              neo-banking screens). Certifications: NPTEL Advanced Data
+              Structures and Algorithms, NPTEL ML Intro, Growth School GenAI.
             </p>
           </div>
           <div className="mono shrink-0 text-left sm:text-right">
@@ -48,7 +54,7 @@ export default function About() {
                 aria-hidden="true"
                 className="size-1.5 rounded-full bg-emerald-400"
               />
-              Open to opportunities
+              Available now
             </p>
           </div>
         </div>
@@ -82,10 +88,10 @@ export default function About() {
               className="h-14 w-14 rounded-xl border border-white/15 object-cover brightness-90"
             />
             <div>
-              <p className="eyebrow">Currently building</p>
-              <h3 className="mt-1.5 text-xl font-bold text-fg">ApertureID</h3>
+              <p className="eyebrow">Latest flagship</p>
+              <h3 className="mt-1.5 text-xl font-bold text-fg">Talent Market Scout</h3>
               <p className="mt-0.5 text-sm text-muted">
-                SCIM 2.0 provisioning &amp; identity lifecycle infrastructure
+                LangGraph agent: clarifies the ask, calls tools, Python computes the numbers
               </p>
             </div>
           </div>
@@ -100,7 +106,7 @@ export default function About() {
             href="#projects"
             className="mono inline-flex shrink-0 items-center gap-1.5 rounded-full border border-accent/60 px-5 py-3 text-xs tracking-wider text-accent uppercase transition hover:bg-accent hover:text-accent-ink"
           >
-            View case study
+            View projects
             <ArrowUpRight className="size-4" aria-hidden="true" />
           </a>
         </div>
