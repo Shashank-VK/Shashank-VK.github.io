@@ -110,7 +110,7 @@ export default function ProjectsCarousel() {
                   <h3 className="h-display mt-3 text-2xl font-bold sm:text-3xl lg:text-4xl">
                     {project.name}
                   </h3>
-                  <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-muted sm:text-base">
+                  <p className="mt-3 text-sm leading-relaxed text-muted sm:text-base">
                     {project.summary}
                   </p>
                 </div>
