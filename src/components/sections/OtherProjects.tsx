@@ -33,7 +33,7 @@ export default function OtherProjects() {
             Additional Codebases
           </h2>
           <p className="mt-3 max-w-2xl text-base text-muted">
-            Utilities, prototypes, and production tooling.
+            More code, each linked to its repository.
           </p>
         </div>
 
