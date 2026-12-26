@@ -1,9 +1,9 @@
-// Skills are limited to what appears in the repos (languages API + READMEs).
+// Skills proven by a listed project or job (FACTS.md, Dec 2026).
 export const skillGroups: { label: string; items: string[] }[] = [
-  { label: "Languages", items: ["TypeScript", "JavaScript", "Python", "SQL / PL/pgSQL", "HTML", "CSS"] },
-  { label: "Web & APIs", items: ["Next.js", "React", "Node.js", "FastAPI", "Tailwind CSS", "Framer Motion"] },
-  { label: "AI / ML", items: ["U-Net (Keras / TensorFlow)", "Streamlit", "Local LLM inference (Gemma)", "Jupyter"] },
-  { label: "Data & Messaging", items: ["PostgreSQL", "Supabase", "Redis", "BullMQ"] },
-  { label: "Security & Identity", items: ["SCIM 2.0", "HMAC / AES-GCM", "Row-level security", "Merkle audit trails"] },
-  { label: "Tooling", items: ["Docker", "GitHub Actions", "Vercel", "Git"] },
+  { label: "AI / Agents", items: ["LLM APIs", "LLM tool calling", "LangGraph", "LangChain", "RAG", "MCP", "LLM evaluation", "Prompt engineering"] },
+  { label: "Backend", items: ["Python", "Java", "FastAPI", "Django REST", "Flask", "REST APIs", "Node.js"] },
+  { label: "Frontend", items: ["React", "TypeScript", "JavaScript", "Next.js", "HTML", "CSS"] },
+  { label: "Data", items: ["SQL", "PostgreSQL", "pgvector", "SQLite", "SQLAlchemy", "NumPy", "scikit-learn"] },
+  { label: "Identity & Auth", items: ["SCIM 2.0", "OAuth 2.0", "JWT", "RBAC"] },
+  { label: "Tooling", items: ["Docker", "Git", "GitHub", "Figma"] },
 ];
