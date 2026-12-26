@@ -67,7 +67,7 @@ export default function Hero() {
         {/* ── Top eyebrow ── */}
         <div className="relative z-20 mx-auto flex w-[min(100%-2.5rem,78rem)] items-center justify-between pt-24 sm:pt-28">
           <p className="mono text-[0.65rem] tracking-[0.28em] text-white/70 uppercase sm:text-xs">
-            Bengaluru · Software Engineer
+            Bengaluru · AI & Software Engineer
           </p>
           <p className="mono hidden text-[0.65rem] tracking-[0.28em] text-white/50 uppercase sm:block sm:text-xs">
             Folio — 2026
@@ -80,18 +80,18 @@ export default function Hero() {
           <div className="order-2 flex flex-row gap-8 lg:order-1 lg:flex-col lg:gap-10">
             <div>
               <p className="h-display text-3xl font-bold tabular-nums sm:text-4xl">
-                100%
+                8.9/10
               </p>
               <p className="mono mt-1 text-[0.65rem] tracking-[0.22em] text-white/65 uppercase">
-                Verified code
+                CGPA · CMR University
               </p>
             </div>
             <div>
               <p className="h-display text-3xl font-bold tabular-nums sm:text-4xl">
-                13/13
+                May 2027
               </p>
               <p className="mono mt-1 text-[0.65rem] tracking-[0.22em] text-white/65 uppercase">
-                Audited repos
+                B.Tech CSE graduation
               </p>
             </div>
           </div>
@@ -138,11 +138,11 @@ export default function Hero() {
           {/* Right description block */}
           <div className="order-3 max-w-xs lg:justify-self-end">
             <p className="mono text-[0.7rem] leading-relaxed tracking-[0.18em] text-white/80 uppercase">
-              ARCHITECTING RESILIENT IDENTITY PLATFORMS, SCIM 2.0 PROTOCOLS, AND
-              APPLIED AI SYSTEMS WITH VERIFIABLE ENGINEERING DEPTH.
+              BUILDING AI AGENTS, LLM EVALUATION AND BACKEND SYSTEMS — WITH
+              NUMBERS CHECKED, NOT JUST CLAIMED.
             </p>
             <p className="mono mt-4 hidden text-[0.65rem] tracking-[0.22em] text-white/45 uppercase lg:block">
-              IDENTITY / API / IAM / FULL-STACK
+              AI / BACKEND / FORWARD-DEPLOYED
             </p>
           </div>
         </div>
@@ -182,13 +182,13 @@ export default function Hero() {
             />
             <span className="min-w-0 flex-1">
               <span className="mono block text-[0.6rem] tracking-[0.24em] text-white/60 uppercase">
-                Flagship Architecture
+                Latest flagship
               </span>
               <span className="block truncate text-sm font-semibold text-white">
-                ApertureID — SCIM 2.0 gateway
+                Talent Market Scout — LangGraph agent
               </span>
               <span className="mono block text-[0.68rem] text-white/60">
-                HMAC verified · Merkle audit chain
+                13/15 relevance · 20/20 golden set
               </span>
             </span>
             <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-black transition group-hover:translate-x-0.5">
