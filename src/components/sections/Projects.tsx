@@ -17,7 +17,7 @@ export default function Projects() {
             id="projects-heading"
             className="h-display mt-3 text-3xl sm:text-4xl md:text-5xl lg:text-6xl"
           >
-            Flagship Engineering
+            Recent Projects
           </h2>
         </div>
 
